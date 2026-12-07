@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="3井字棋/3井字棋.vcxproj" Id="33095700-9172-444b-add1-d53a46d54d3a" />
+</Solution>

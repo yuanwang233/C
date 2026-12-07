@@ -1,0 +1,26 @@
+# Visual Studio 缓存与编译输出
+.vs/
+*.ipch
+Debug/
+Release/
+x64/
+x86/
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.tlog
+
+# Dev-C++ / GCC 编译输出
+*.exe
+*.o
+*.out
+*.stackdump
+
+# 构建日志
+*.log
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store

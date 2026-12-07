@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="练习/练习.vcxproj" Id="59acb0f5-3cd1-4f5c-97fd-5351fffcad86" />
+</Solution>
